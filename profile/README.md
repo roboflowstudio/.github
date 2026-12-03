@@ -13,7 +13,7 @@
   <a href="https://roboflows.studio/docs">Docs</a> ·
   <a href="https://github.com/roboflowstudio/n8n-nodes-roboflowstudio">n8n nodes</a> ·
   <a href="https://www.facebook.com/roboflowstudio">Facebook</a> ·
-  <a href="https://www.instagram.com/roboflowstudio">Instagram</a>
+  <a href="https://www.instagram.com/roboflow.studio/">Instagram</a>
 </p>
 
 ---
