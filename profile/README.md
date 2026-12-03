@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/roboflowstudio/n8n-nodes-roboflow/main/icons/roboflow.svg" width="88" height="88" alt="RoboFlow Studio">
+  <img src="https://raw.githubusercontent.com/roboflowstudio/n8n-nodes-roboflowstudio/main/icons/roboflow.svg" width="88" height="88" alt="RoboFlow Studio">
 </p>
 
 <h3 align="center">RoboFlow Studio</h3>
@@ -11,14 +11,16 @@
 <p align="center">
   <a href="https://roboflows.studio">Website</a> ·
   <a href="https://roboflows.studio/docs">Docs</a> ·
-  <a href="https://github.com/roboflowstudio/n8n-nodes-roboflow">n8n nodes</a>
+  <a href="https://github.com/roboflowstudio/n8n-nodes-roboflowstudio">n8n nodes</a> ·
+  <a href="https://www.facebook.com/roboflowstudio">Facebook</a> ·
+  <a href="https://www.instagram.com/roboflowstudio">Instagram</a>
 </p>
 
 ---
 
 **Open source**
 
-- [`n8n-nodes-roboflow`](https://github.com/roboflowstudio/n8n-nodes-roboflow): the official n8n nodes. Start workflows from new orders, tickets and messages, answer customers from n8n, and keep your RoboFlow sheets up to date.
+- [`n8n-nodes-roboflowstudio`](https://github.com/roboflowstudio/n8n-nodes-roboflowstudio): the official n8n nodes. Start workflows from new orders, tickets and messages, answer customers from n8n, and keep your RoboFlow sheets up to date.
 
 **Security**
 
